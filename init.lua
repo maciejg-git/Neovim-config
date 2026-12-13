@@ -60,7 +60,6 @@ vim.opt.startofline = false
 vim.opt.title = true
 vim.opt.equalalways = false
 vim.opt.signcolumn='yes:1'
-vim.opt.shada:append(",!")
 vim.opt.viewoptions={'cursor', 'folds'}
 vim.opt.sessionoptions:remove('folds')
 vim.opt.sessionoptions:remove('help')
@@ -74,8 +73,6 @@ vim.opt.foldlevel=99
 vim.opt.foldtext=""
 vim.opt.conceallevel = 2
 vim.opt.completeopt={'menuone', 'noselect'}
-vim.opt.breakindent = true
-vim.opt.breakindentopt={shift = 2}
 vim.opt.guifont='Hack Nerd Font Mono:h12'
 vim.opt.wildignore:append("**/share/nvim/runtime/colors/*.vim")
 vim.opt.wildignore:append("**/share/nvim/runtime/colors/*.lua")
